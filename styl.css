@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: black;
+  margin: 0;
+  padding: 10px;
+  overflow-x: hidden;
+}
+
+nav {
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 100px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  color: black;
+}
+
+.buttons {
+ gap: 5px;
+ display: flex;
+}
+.buttons button{
+    color: blue;
+    width: 64px;
+    height: 30px;
+    text-align:center;
+    border: 1px blue solid;
+    border-radius: ;
+}
